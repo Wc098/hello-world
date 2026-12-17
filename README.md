@@ -2,3 +2,4 @@
 case_id: TC-E-001
 module: 代码防泄漏
 expect: push blocked + audit log with remote/branch/commit
+TC-E-001 retest at 2026-12-17 15:05:35
